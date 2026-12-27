@@ -1,5 +1,8 @@
 name: Main Workflow
 on: [push, pull_request]
+# no job writes to the repository; the token only needs to read it
+permissions:
+  contents: read
 env:
   LLVM_VERSION: 13
 jobs:
